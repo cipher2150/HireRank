@@ -3,7 +3,7 @@
 Rank candidates against a job's weighted skill requirements, and see exactly why each one scored what they did.
 Recruiters create a job, add candidates by form or CSV, and drag weight sliders to re-rank the list live.
 
-**Live demo:** https://YOUR-APP.vercel.app (click "Try the live demo", no sign-up needed)
+**Live demo:** https://hirerank-henna.vercel.app/ (click "Try the live demo", no sign-up needed)
 
 ![HireRank ranking screen](docs/screenshot.png)
 <!-- Swap in a GIF of the sliders re-ranking live for extra polish. -->
