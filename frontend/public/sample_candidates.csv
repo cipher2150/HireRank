@@ -1,0 +1,6 @@
+name,email,location,years_experience,skills,open_to_remote
+Maya Fischer,maya.fischer@example.com,Berlin,6,React;TypeScript;Django;Postgres;Docker,true
+Leo Martins,leo.martins@example.com,Lisbon,3.5,JS;reactjs;Node.js;AWS,true
+Anika Rao,anika.rao@example.com,Bangalore,4,React Native;JS;Redux;GraphQL,false
+Tom Becker,tom.becker@example.com,London,8,Python;SQL;Spark;Airflow;Kafka,false
+Sara Lindqvist,sara.lindqvist@example.com,Amsterdam,2,py;Django;DRF;Docker;k8s,true
